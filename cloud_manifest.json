@@ -1,11 +1,11 @@
 {
-  "build_id": 202612291748,
-  "version": "1.2.1748",
+  "build_id": 202612291752,
+  "version": "1.2.1752",
   "min_apk_code": 1,
   "latest_apk_code": 2,
   "server_endpoint": "172.236.246.206:30659",
   "auto_connect": true,
-  "pck_size": 1906592,
+  "pck_size": 1906400,
   "pck_url": "https://github.com/juliogatitopanquesito/craftsman2-ota/releases/download/latest/craftsman-2.pck",
   "apk_url": "https://github.com/juliogatitopanquesito/craftsman2-ota/releases/download/latest/craftsman-2-instalador.apk"
 }
